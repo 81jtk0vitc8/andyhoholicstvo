@@ -1,0 +1,1964 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Andyho Holičstvo – najlepší barber a barbershop v Čadci. Pánsky holič, detský holič, klasické holenie britvou, strihanie nožnicami, fade strihy, pompadour, retro účesy. Navštívte najlepšie holičstvo v Čadci!">
+    <meta name="keywords" content="Andyho holičstvo, barber Čadca, barbier Čadca, barbershop Čadca, holič Čadca, kaderník Čadca, holičstvo Čadca, pánsky holič, pánske kaderníctvo, detský holič, holenie britvou, holenie shavettou, strihanie nožnicami, strihanie strojčekom, fade, taper, pompadour, retro účes, vintage barber, oldschool barber, najlepší barber, masáž hlavy, horúci uterák, klasické holenie, pánsky účes, detský účes">
+    <meta name="author" content="Andyho Holičstvo">
+    <meta name="robots" content="index, follow">
+    <meta name="geo.region" content="SK-ZI">
+    <meta name="geo.placename" content="Čadca">
+    <!-- Open Graph -->
+    <meta property="og:title" content="Andyho Holičstvo | Najlepší Barber & Barbershop v Čadci">
+    <meta property="og:description" content="Profesionálne pánske a detské holičstvo v Čadci. Klasické holenie britvou, fade strihy, retro účesy a viac. Navštívte Andyho Holičstvo!">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="sk_SK">
+    <title>Andyho Holičstvo | Najlepší Barber & Barbershop Čadca – Holič, Kaderník, Pánske & Detské Účesy</title>
+    <link rel="canonical" href="https://www.andyhoholicstvo.sk/">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Montserrat:wght@300;400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            /* Deep navy & warm copper/terracotta palette */
+            --accent: #C27D5F;
+            --accent-light: #D9A68E;
+            --accent-dark: #9E5F44;
+            --accent-glow: rgba(194, 125, 95, 0.15);
+            --navy: #0B1221;
+            --navy-light: #111B2E;
+            --navy-mid: #162240;
+            --slate: #1E2A45;
+            --blue-gray: #2A3A5C;
+            --steel: #4A5E80;
+            --silver: #8A9BBF;
+            --light: #C8D3E8;
+            --cream: #F0ECE6;
+            --white: #F8F6F2;
+            --teal: #4A8B8B;
+            --teal-dark: #2D6363;
+        }
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--navy);
+            color: var(--white);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: var(--navy); }
+        ::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 4px; }
+        ::selection { background: var(--accent); color: var(--navy); }
+        /* ===== UTILITY ===== */
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+        .section-label {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 0.75rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 1rem;
+            display: inline-block;
+        }
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            font-weight: 900;
+            line-height: 1.15;
+            margin-bottom: 1.5rem;
+            color: var(--white);
+        }
+        .section-title span { color: var(--accent); }
+        .accent-line {
+            width: 60px;
+            height: 2px;
+            background: linear-gradient(90deg, var(--accent), var(--teal));
+            margin-bottom: 2rem;
+        }
+        .accent-line.center { margin-left: auto; margin-right: auto; }
+        .ornament {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+        .ornament-line {
+            width: 80px;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--accent), transparent);
+        }
+        .ornament-diamond {
+            width: 8px;
+            height: 8px;
+            background: var(--accent);
+            transform: rotate(45deg);
+            flex-shrink: 0;
+        }
+        /* ===== NAVIGATION ===== */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(11, 18, 33, 0.95);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(194, 125, 95, 0.12);
+            transition: all 0.3s ease;
+        }
+        .nav-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 80px;
+        }
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+        }
+        .nav-logo-icon { width: 48px; height: 48px; }
+        .nav-logo-icon svg { width: 100%; height: 100%; }
+        .nav-logo-text { display: flex; flex-direction: column; }
+        .nav-logo-name {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 1.5rem;
+            color: var(--accent);
+            letter-spacing: 3px;
+            line-height: 1;
+        }
+        .nav-logo-sub {
+            font-size: 0.6rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--silver);
+        }
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            align-items: center;
+        }
+        .nav-links a {
+            text-decoration: none;
+            color: var(--light);
+            font-size: 0.8rem;
+            font-weight: 500;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background: var(--accent);
+            transition: width 0.3s ease;
+        }
+        .nav-links a:hover { color: var(--accent); }
+        .nav-links a:hover::after { width: 100%; }
+        .nav-cta {
+            padding: 0.6rem 1.5rem !important;
+            background: transparent !important;
+            border: 1px solid var(--accent) !important;
+            color: var(--accent) !important;
+            font-size: 0.75rem !important;
+            letter-spacing: 2px !important;
+            transition: all 0.3s ease !important;
+            cursor: pointer;
+        }
+        .nav-cta:hover {
+            background: var(--accent) !important;
+            color: var(--navy) !important;
+        }
+        .nav-cta::after { display: none !important; }
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            padding: 5px;
+            background: none;
+            border: none;
+        }
+        .hamburger span {
+            width: 25px;
+            height: 2px;
+            background: var(--accent);
+            transition: all 0.3s ease;
+            display: block;
+        }
+        /* ===== HERO ===== */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            background: var(--navy);
+        }
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            background:
+                radial-gradient(ellipse at 20% 50%, rgba(194, 125, 95, 0.07) 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 20%, rgba(74, 139, 139, 0.06) 0%, transparent 50%),
+                radial-gradient(ellipse at 50% 90%, rgba(194, 125, 95, 0.04) 0%, transparent 50%);
+        }
+        .hero-pattern {
+            position: absolute;
+            inset: 0;
+            opacity: 0.025;
+            background-image:
+                repeating-linear-gradient(0deg, transparent, transparent 59px, var(--accent) 59px, var(--accent) 60px),
+                repeating-linear-gradient(90deg, transparent, transparent 59px, var(--accent) 59px, var(--accent) 60px);
+        }
+        /* Decorative floating shapes */
+        .hero-decor {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            overflow: hidden;
+        }
+        .hero-decor .circle {
+            position: absolute;
+            border-radius: 50%;
+            border: 1px solid rgba(194, 125, 95, 0.08);
+        }
+        .hero-decor .circle:nth-child(1) {
+            width: 400px; height: 400px; top: -100px; right: -100px;
+            animation: floatSlow 20s ease-in-out infinite;
+        }
+        .hero-decor .circle:nth-child(2) {
+            width: 250px; height: 250px; bottom: 10%; left: -50px;
+            border-color: rgba(74, 139, 139, 0.08);
+            animation: floatSlow 15s ease-in-out infinite reverse;
+        }
+        .hero-decor .circle:nth-child(3) {
+            width: 150px; height: 150px; top: 30%; right: 15%;
+            animation: floatSlow 12s ease-in-out infinite;
+        }
+        @keyframes floatSlow {
+            0%, 100% { transform: translate(0, 0); }
+            50% { transform: translate(20px, -20px); }
+        }
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            max-width: 900px;
+            padding: 0 2rem;
+        }
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 0.5rem 1.5rem;
+            border: 1px solid rgba(194, 125, 95, 0.3);
+            margin-bottom: 2rem;
+            font-size: 0.7rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--accent);
+            background: rgba(194, 125, 95, 0.04);
+        }
+        .hero-badge-dot {
+            width: 6px;
+            height: 6px;
+            background: var(--accent);
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgba(194, 125, 95, 0.4); }
+            50% { opacity: 0.6; box-shadow: 0 0 0 6px rgba(194, 125, 95, 0); }
+        }
+        .hero-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(3rem, 8vw, 7rem);
+            font-weight: 900;
+            line-height: 0.95;
+            margin-bottom: 0.5rem;
+            color: var(--white);
+        }
+        .hero-title .outline {
+            -webkit-text-stroke: 1.5px var(--accent);
+            color: transparent;
+        }
+        .hero-title .accent-text {
+            color: var(--accent);
+            display: block;
+            font-style: italic;
+            font-size: 0.55em;
+            background: linear-gradient(135deg, var(--accent), var(--teal));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .hero-subtitle {
+            font-size: 1rem;
+            font-weight: 300;
+            color: var(--silver);
+            margin-bottom: 3rem;
+            letter-spacing: 2px;
+        }
+        .hero-subtitle span {
+            color: var(--accent-light);
+        }
+        .hero-buttons {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 1rem 2.5rem;
+            background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+            border: none;
+            cursor: pointer;
+        }
+        .btn-primary::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, var(--accent-dark), var(--teal-dark));
+            transform: translateX(-100%);
+            transition: transform 0.4s ease;
+        }
+        .btn-primary:hover::before { transform: translateX(0); }
+        .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(194, 125, 95, 0.25); }
+        .btn-primary span, .btn-primary svg { position: relative; z-index: 1; }
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 1rem 2.5rem;
+            background: transparent;
+            color: var(--light);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            border: 1px solid rgba(200, 211, 232, 0.2);
+            transition: all 0.3s ease;
+        }
+        .btn-secondary:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+            background: rgba(194, 125, 95, 0.05);
+        }
+        .hero-scroll {
+            position: absolute;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--silver);
+            font-size: 0.65rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        .hero-scroll:hover { color: var(--accent); }
+        .scroll-line {
+            width: 1px;
+            height: 40px;
+            background: linear-gradient(to bottom, var(--accent), transparent);
+            animation: scrollDown 2s infinite;
+        }
+        @keyframes scrollDown {
+            0% { transform: scaleY(0); transform-origin: top; }
+            50% { transform: scaleY(1); transform-origin: top; }
+            51% { transform: scaleY(1); transform-origin: bottom; }
+            100% { transform: scaleY(0); transform-origin: bottom; }
+        }
+        /* ===== STATS BAR ===== */
+        .stats-bar {
+            background: var(--navy-light);
+            border-top: 1px solid rgba(194, 125, 95, 0.1);
+            border-bottom: 1px solid rgba(194, 125, 95, 0.1);
+            padding: 3rem 0;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            text-align: center;
+        }
+        .stat-item {}
+        .stat-number {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 2.5rem;
+            color: var(--accent);
+            line-height: 1;
+        }
+        .stat-label {
+            font-size: 0.75rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--silver);
+            margin-top: 0.5rem;
+        }
+        /* ===== ABOUT ===== */
+        .about {
+            padding: 8rem 0;
+            background: var(--navy-light);
+            position: relative;
+        }
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        .about-image { position: relative; }
+        .about-image-frame {
+            position: relative;
+            aspect-ratio: 3/4;
+            overflow: hidden;
+            border: 1px solid rgba(194, 125, 95, 0.15);
+        }
+        .about-image-frame::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(194, 125, 95, 0.1), transparent 50%);
+            z-index: 1;
+        }
+        .about-img-placeholder {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--slate) 0%, var(--navy-mid) 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+        }
+        .about-img-placeholder svg { width: 100px; height: 100px; opacity: 0.12; }
+        .about-img-placeholder span {
+            font-size: 0.7rem;
+            color: var(--silver);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            opacity: 0.4;
+        }
+        .about-image-border {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            right: -20px;
+            bottom: -20px;
+            border: 1px solid var(--accent);
+            opacity: 0.2;
+            pointer-events: none;
+        }
+        .about-experience {
+            position: absolute;
+            bottom: -20px;
+            right: -20px;
+            background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+            color: var(--white);
+            padding: 1.5rem 2rem;
+            text-align: center;
+            z-index: 2;
+        }
+        .about-experience-number { font-family: 'Bebas Neue', sans-serif; font-size: 3rem; line-height: 1; }
+        .about-experience-text { font-size: 0.65rem; letter-spacing: 2px; text-transform: uppercase; font-weight: 600; }
+        .about-text p {
+            color: var(--light);
+            margin-bottom: 1.5rem;
+            font-weight: 300;
+            line-height: 1.8;
+        }
+        .about-text strong { color: var(--accent-light); font-weight: 500; }
+        .about-features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        .about-feature {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+        .about-feature-icon {
+            width: 42px;
+            height: 42px;
+            border: 1px solid rgba(194, 125, 95, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            background: rgba(194, 125, 95, 0.04);
+        }
+        .about-feature-icon svg { width: 18px; height: 18px; stroke: var(--accent); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+        .about-feature span { font-size: 0.85rem; font-weight: 500; color: var(--white); }
+        /* ===== SERVICES ===== */
+        .services {
+            padding: 8rem 0;
+            background: var(--navy);
+            position: relative;
+        }
+        .services-header { text-align: center; margin-bottom: 4rem; }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+        .service-card {
+            background: var(--navy-light);
+            border: 1px solid rgba(194, 125, 95, 0.08);
+            padding: 2.5rem 2rem;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.4s ease;
+        }
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(90deg, var(--accent), var(--teal));
+            transform: scaleX(0);
+            transition: transform 0.5s ease;
+            transform-origin: left;
+        }
+        .service-card:hover::before { transform: scaleX(1); }
+        .service-card:hover {
+            border-color: rgba(194, 125, 95, 0.2);
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+        .service-number {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 3rem;
+            background: linear-gradient(135deg, rgba(194, 125, 95, 0.12), rgba(74, 139, 139, 0.08));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1;
+            margin-bottom: 1rem;
+        }
+        .service-icon {
+            width: 50px;
+            height: 50px;
+            margin-bottom: 1.5rem;
+        }
+        .service-icon svg { width: 100%; height: 100%; }
+        .service-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            margin-bottom: 0.75rem;
+            color: var(--white);
+        }
+        .service-card p {
+            font-size: 0.85rem;
+            color: var(--silver);
+            line-height: 1.7;
+            font-weight: 300;
+        }
+        .service-card p strong { color: var(--accent-light); font-weight: 400; }
+        .service-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 1.25rem;
+        }
+        .service-tag {
+            font-size: 0.65rem;
+            padding: 0.3rem 0.7rem;
+            border: 1px solid rgba(194, 125, 95, 0.2);
+            color: var(--accent);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            background: rgba(194, 125, 95, 0.03);
+        }
+        /* ===== STYLES / GALLERY ===== */
+        .styles {
+            padding: 8rem 0;
+            background: var(--navy-light);
+            position: relative;
+        }
+        .styles-header { text-align: center; margin-bottom: 4rem; }
+        .styles-categories {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 3rem;
+        }
+        .style-cat-btn {
+            padding: 0.55rem 1.3rem;
+            background: transparent;
+            border: 1px solid rgba(200, 211, 232, 0.1);
+            color: var(--silver);
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.7rem;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .style-cat-btn:hover,
+        .style-cat-btn.active {
+            border-color: var(--accent);
+            color: var(--accent);
+            background: rgba(194, 125, 95, 0.06);
+        }
+        .styles-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.5rem;
+        }
+        .style-card {
+            position: relative;
+            aspect-ratio: 1;
+            overflow: hidden;
+            cursor: pointer;
+            border: 1px solid rgba(194, 125, 95, 0.06);
+            transition: all 0.4s ease;
+        }
+        .style-card.hidden {
+            display: none;
+        }
+        .style-card:hover {
+            border-color: rgba(194, 125, 95, 0.3);
+            transform: translateY(-3px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+        }
+        .style-card-bg {
+            width: 100%;
+            height: 100%;
+            transition: transform 0.6s ease;
+        }
+        /* Unique gradient per card */
+        .style-card:nth-child(1) .style-card-bg { background: linear-gradient(135deg, #1a2540, #2a3a5c, #1e3345); }
+        .style-card:nth-child(2) .style-card-bg { background: linear-gradient(135deg, #1e2d42, #3a4a6c, #253548); }
+        .style-card:nth-child(3) .style-card-bg { background: linear-gradient(135deg, #2a2030, #3d3050, #1e2d42); }
+        .style-card:nth-child(4) .style-card-bg { background: linear-gradient(135deg, #1a2840, #2c4060, #1e3040); }
+        .style-card:nth-child(5) .style-card-bg { background: linear-gradient(135deg, #1e2535, #3a4560, #252e42); }
+        .style-card:nth-child(6) .style-card-bg { background: linear-gradient(135deg, #202a3d, #384868, #1e3348); }
+        .style-card:nth-child(7) .style-card-bg { background: linear-gradient(135deg, #1c2438, #2e4058, #223040); }
+        .style-card:nth-child(8) .style-card-bg { background: linear-gradient(135deg, #22283c, #3c4a68, #202e45); }
+        .style-card:nth-child(9) .style-card-bg { background: linear-gradient(135deg, #1e2840, #344560, #1e3345); }
+        .style-card:nth-child(10) .style-card-bg { background: linear-gradient(135deg, #1a2238, #30425c, #223548); }
+        .style-card:nth-child(11) .style-card-bg { background: linear-gradient(135deg, #202535, #384260, #1e2e42); }
+        .style-card:nth-child(12) .style-card-bg { background: linear-gradient(135deg, #1c2840, #2a3c5a, #203040); }
+        .style-card:hover .style-card-bg { transform: scale(1.08); }
+        .style-card-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(11, 18, 33, 0.95) 0%, rgba(11, 18, 33, 0.2) 50%, transparent 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 1.5rem;
+        }
+        .style-card h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.1rem;
+            color: var(--white);
+            margin-bottom: 0.25rem;
+        }
+        .style-card p {
+            font-size: 0.7rem;
+            color: var(--accent);
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+        /* ===== PRICING ===== */
+        .pricing {
+            padding: 8rem 0;
+            background: var(--navy);
+            position: relative;
+        }
+        .pricing-header { text-align: center; margin-bottom: 4rem; }
+        .pricing-table { max-width: 800px; margin: 0 auto; }
+        .pricing-category { margin-bottom: 3rem; }
+        .pricing-category-title {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 1.5rem;
+            letter-spacing: 3px;
+            color: var(--accent);
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.75rem;
+            border-bottom: 1px solid rgba(194, 125, 95, 0.2);
+        }
+        .pricing-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            padding: 1rem 0;
+            border-bottom: 1px solid rgba(200, 211, 232, 0.05);
+            transition: all 0.3s ease;
+        }
+        .pricing-item:hover {
+            padding-left: 1rem;
+            border-bottom-color: rgba(194, 125, 95, 0.2);
+        }
+        .pricing-item-info h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.1rem;
+            color: var(--white);
+            margin-bottom: 0.25rem;
+        }
+        .pricing-item-info p { font-size: 0.75rem; color: var(--silver); font-weight: 300; }
+        .pricing-item-dots {
+            flex: 1;
+            margin: 0 1rem;
+            border-bottom: 1px dotted rgba(194, 125, 95, 0.15);
+            min-width: 40px;
+            margin-bottom: 8px;
+        }
+        .pricing-item-price {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 1.5rem;
+            color: var(--accent);
+            white-space: nowrap;
+        }
+        /* ===== PROCESS ===== */
+        .process {
+            padding: 8rem 0;
+            background: var(--navy-light);
+        }
+        .process-header { text-align: center; margin-bottom: 4rem; }
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            position: relative;
+        }
+        .process-steps::before {
+            content: '';
+            position: absolute;
+            top: 35px;
+            left: 10%;
+            right: 10%;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--accent), var(--teal), transparent);
+            opacity: 0.25;
+        }
+        .process-step { text-align: center; position: relative; }
+        .process-step-number {
+            width: 70px;
+            height: 70px;
+            border: 1px solid var(--accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 1.5rem;
+            color: var(--accent);
+            background: var(--navy-light);
+            position: relative;
+            z-index: 1;
+            transition: all 0.3s ease;
+        }
+        .process-step:hover .process-step-number {
+            background: var(--accent);
+            color: var(--navy);
+        }
+        .process-step h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            color: var(--white);
+        }
+        .process-step p { font-size: 0.8rem; color: var(--silver); font-weight: 300; line-height: 1.6; }
+        /* ===== TESTIMONIALS ===== */
+        .testimonials {
+            padding: 8rem 0;
+            background: var(--navy);
+            position: relative;
+        }
+        .testimonials-header { text-align: center; margin-bottom: 4rem; }
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+        .testimonial-card {
+            background: var(--navy-light);
+            border: 1px solid rgba(194, 125, 95, 0.08);
+            padding: 2.5rem;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+        .testimonial-card:hover {
+            border-color: rgba(194, 125, 95, 0.2);
+            transform: translateY(-3px);
+        }
+        .testimonial-quote {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: var(--accent);
+            opacity: 0.3;
+            line-height: 1;
+            margin-bottom: 1rem;
+        }
+        .testimonial-stars { display: flex; gap: 0.2rem; margin-bottom: 1rem; }
+        .star { color: var(--accent); font-size: 0.85rem; }
+        .testimonial-text {
+            font-size: 0.9rem;
+            color: var(--light);
+            font-weight: 300;
+            line-height: 1.8;
+            font-style: italic;
+            margin-bottom: 1.5rem;
+        }
+        .testimonial-author { display: flex; align-items: center; gap: 1rem; }
+        .testimonial-avatar {
+            width: 45px;
+            height: 45px;
+            background: linear-gradient(135deg, var(--accent), var(--teal));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 1.2rem;
+            color: var(--white);
+        }
+        .testimonial-author-name { font-weight: 600; font-size: 0.9rem; color: var(--white); }
+        .testimonial-author-info { font-size: 0.7rem; color: var(--silver); letter-spacing: 1px; }
+        /* ===== CONTACT ===== */
+        .contact {
+            padding: 8rem 0;
+            background: var(--navy-light);
+            position: relative;
+        }
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+        .contact-info-item {
+            display: flex;
+            gap: 1.25rem;
+            margin-bottom: 2rem;
+            align-items: flex-start;
+        }
+        .contact-info-icon {
+            width: 50px;
+            height: 50px;
+            border: 1px solid rgba(194, 125, 95, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            background: rgba(194, 125, 95, 0.04);
+        }
+        .contact-info-icon svg { width: 20px; height: 20px; stroke: var(--accent); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+        .contact-info-item h4 {
+            font-size: 0.7rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 0.5rem;
+        }
+        .contact-info-item p { color: var(--light); font-weight: 300; font-size: 0.95rem; line-height: 1.6; }
+        .contact-hours {
+            margin-top: 2.5rem;
+            padding: 2rem;
+            border: 1px solid rgba(194, 125, 95, 0.12);
+            background: rgba(194, 125, 95, 0.02);
+        }
+        .contact-hours h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            margin-bottom: 1.25rem;
+            color: var(--white);
+        }
+        .hours-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.6rem 0;
+            border-bottom: 1px solid rgba(200, 211, 232, 0.05);
+        }
+        .hours-row span:first-child { color: var(--light); font-weight: 300; font-size: 0.9rem; }
+        .hours-row span:last-child { color: var(--accent); font-weight: 500; font-size: 0.9rem; }
+        .contact-map {
+            width: 100%;
+            height: 100%;
+            min-height: 400px;
+            background: var(--slate);
+            border: 1px solid rgba(194, 125, 95, 0.08);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+        .map-placeholder { text-align: center; color: var(--silver); }
+        .map-placeholder svg { width: 60px; height: 60px; stroke: var(--accent); fill: none; stroke-width: 1.5; opacity: 0.3; margin-bottom: 1rem; }
+        .map-placeholder p { font-size: 0.8rem; letter-spacing: 1px; }
+        /* ===== FOOTER ===== */
+        footer {
+            background: var(--navy);
+            border-top: 1px solid rgba(194, 125, 95, 0.12);
+            padding: 4rem 0 2rem;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+        .footer-brand-text {
+            font-size: 0.85rem;
+            color: var(--silver);
+            font-weight: 300;
+            line-height: 1.8;
+            margin-top: 1rem;
+        }
+        .footer-col h4 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 1.1rem;
+            letter-spacing: 2px;
+            color: var(--accent);
+            margin-bottom: 1.25rem;
+        }
+        .footer-col ul { list-style: none; }
+        .footer-col ul li { margin-bottom: 0.6rem; }
+        .footer-col ul li a {
+            text-decoration: none;
+            color: var(--silver);
+            font-size: 0.85rem;
+            font-weight: 300;
+            transition: color 0.3s ease;
+        }
+        .footer-col ul li a:hover { color: var(--accent); }
+        .footer-bottom {
+            border-top: 1px solid rgba(200, 211, 232, 0.05);
+            padding-top: 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        .footer-bottom p { font-size: 0.75rem; color: var(--silver); font-weight: 300; }
+        .footer-social { display: flex; gap: 1rem; }
+        .footer-social a {
+            width: 40px;
+            height: 40px;
+            border: 1px solid rgba(194, 125, 95, 0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        .footer-social a:hover {
+            border-color: var(--accent);
+            background: rgba(194, 125, 95, 0.1);
+        }
+        .footer-social a svg { width: 16px; height: 16px; stroke: var(--accent); fill: none; stroke-width: 2; }
+        /* ===== SEO HIDDEN ===== */
+        .seo-keywords {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+        
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 1024px) {
+            .services-grid { grid-template-columns: repeat(2, 1fr); }
+            .styles-grid { grid-template-columns: repeat(3, 1fr); }
+            .process-steps { grid-template-columns: repeat(2, 1fr); }
+            .process-steps::before { display: none; }
+            .footer-grid { grid-template-columns: repeat(2, 1fr); }
+            .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+            .testimonials-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        
+        @media (max-width: 768px) {
+            .nav-inner {
+                padding: 0 1rem; /* Zmenšené odsadenie bližšie k okraju */
+                justify-content: center; /* Vycentrovanie loga pre elegantnejsi vzhlad na mobile */
+                position: relative;
+            }
+            .hamburger {
+                display: flex;
+                position: absolute;
+                left: 1rem; /* Burger tlačidlo je posunuté čo najbližšie k ľavému rohu */
+                top: 50%;
+                transform: translateY(-50%);
+            }
+            .nav-logo {
+                margin: 0;
+            }
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 80px;
+                left: 0;
+                width: 100%;
+                background: rgba(11, 18, 33, 0.98);
+                flex-direction: column;
+                padding: 2rem;
+                gap: 1.5rem;
+                border-bottom: 1px solid rgba(194, 125, 95, 0.12);
+            }
+            .nav-links.active { display: flex; }
+            .about-grid { grid-template-columns: 1fr; gap: 3rem; }
+            .services-grid { grid-template-columns: 1fr; }
+            .styles-grid { grid-template-columns: repeat(2, 1fr); }
+            .testimonials-grid { grid-template-columns: 1fr; }
+            .contact-grid { grid-template-columns: 1fr; }
+            .footer-grid { grid-template-columns: 1fr; }
+            .process-steps { grid-template-columns: 1fr; }
+            .hero-title { font-size: clamp(2.5rem, 10vw, 5rem); }
+            .about-features { grid-template-columns: 1fr; }
+            .stats-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        
+        @media (max-width: 480px) {
+            .styles-grid { grid-template-columns: 1fr; }
+            .hero-buttons { flex-direction: column; align-items: center; }
+            .stats-grid { grid-template-columns: 1fr; }
+        }
+        
+        /* ===== ANIMATIONS ===== */
+        .fade-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        .fade-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .fade-up:nth-child(2) { transition-delay: 0.1s; }
+        .fade-up:nth-child(3) { transition-delay: 0.2s; }
+        .fade-up:nth-child(4) { transition-delay: 0.3s; }
+        .fade-up:nth-child(5) { transition-delay: 0.15s; }
+        .fade-up:nth-child(6) { transition-delay: 0.25s; }
+    </style>
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BarberShop",
+        "name": "Andyho Holičstvo",
+        "alternateName": ["Andyho Holicstvo", "Andyho barbershop", "Barber Čadca"],
+        "description": "Najlepší barber a barbershop v Čadci. Profesionálne pánske a detské holičstvo, klasické holenie britvou, fade strihy, retro a vintage účesy.",
+        "url": "https://www.andyhoholicstvo.sk",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "ul. SNP 2923/21",
+            "addressLocality": "Čadca",
+            "postalCode": "022 01",
+            "addressCountry": "SK"
+        },
+        "geo": { "@type": "GeoCoordinates", "latitude": "49.4381", "longitude": "18.7876" },
+        "telephone": "+421 911 607 879",
+        "openingHoursSpecification": [
+            { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "18:00" },
+            { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "14:00" }
+        ],
+        "priceRange": "€€",
+        "areaServed": { "@type": "City", "name": "Čadca" },
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Služby holičstva",
+            "itemListElement": [
+                {"@type":"Offer","itemOffered":{"@type":"Service","name":"Klasické strihanie vlasov"}},
+                {"@type":"Offer","itemOffered":{"@type":"Service","name":"Holenie britvou"}},
+                {"@type":"Offer","itemOffered":{"@type":"Service","name":"Fade strihy"}},
+                {"@type":"Offer","itemOffered":{"@type":"Service","name":"Taper strihy"}},
+                {"@type":"Offer","itemOffered":{"@type":"Service","name":"Detské účesy"}},
+                {"@type":"Offer","itemOffered":{"@type":"Service","name":"Masáž hlavy"}},
+                {"@type":"Offer","itemOffered":{"@type":"Service","name":"Vlasový styling"}}
+            ]
+        }
+    }
+    </script>
+</head>
+<body>
+    <!-- NAVIGATION -->
+    <nav role="navigation" aria-label="Hlavná navigácia">
+        <div class="nav-inner">
+            <a href="#domov" class="nav-logo" aria-label="Andyho Holičstvo - Domov">
+                <div class="nav-logo-icon">
+                    <svg viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="2" y="2" width="46" height="46" rx="2" stroke="#C27D5F" stroke-width="1.5"/>
+                        <path d="M17 12 C17 12 25 8 33 12 L33 18 C33 18 25 22 17 18Z" stroke="#C27D5F" stroke-width="1.2" fill="none"/>
+                        <path d="M25 22 L25 42" stroke="#C27D5F" stroke-width="1.5"/>
+                        <path d="M20 28 L30 28" stroke="#C27D5F" stroke-width="1"/>
+                        <path d="M18 34 L32 34" stroke="#C27D5F" stroke-width="1"/>
+                        <circle cx="25" cy="42" r="2" fill="#C27D5F"/>
+                        <circle cx="21" cy="15" r="1" fill="#4A8B8B"/>
+                        <circle cx="29" cy="15" r="1" fill="#4A8B8B"/>
+                    </svg>
+                </div>
+                <div class="nav-logo-text">
+                    <span class="nav-logo-name">ANDYHO</span>
+                    <span class="nav-logo-sub">Holičstvo • Čadca</span>
+                </div>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#domov">Domov</a></li>
+                <li><a href="#o-nas">O nás</a></li>
+                <li><a href="#sluzby">Služby</a></li>
+                <li><a href="#ucesy">Účesy</a></li>
+                <li><a href="#cennik">Cenník</a></li>
+                <li><a href="#kontakt">Kontakt</a></li>
+                <li><a href="https://booqme.sk/sk/rezervacia/andyho-holicstvo" class="nav-cta">Rezervácia</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+    <!-- HERO -->
+    <header class="hero" id="domov">
+        <div class="hero-bg"></div>
+        <div class="hero-pattern"></div>
+        <div class="hero-decor">
+            <div class="circle"></div>
+            <div class="circle"></div>
+            <div class="circle"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="hero-badge-dot"></span>
+                <span>Najlepšie holičstvo v Čadci</span>
+            </div>
+            <h1 class="hero-title">
+                ANDYHO
+                <span class="outline">HOLIČSTVO</span>
+                <span class="accent-text">Barbershop Čadca</span>
+            </h1>
+            <p class="hero-subtitle">
+                <span>Klasické holenie</span> · Fade strihy · Retro účesy · Profesionálna starostlivosť
+            </p>
+            <div class="hero-buttons">
+                <a href="https://booqme.sk/sk/rezervacia/andyho-holicstvo" class="btn-primary">
+                    <span>Rezervovať termín</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="#sluzby" class="btn-secondary">
+                    Naše služby
+                </a>
+            </div>
+        </div>
+        <a href="#o-nas" class="hero-scroll" aria-label="Posunúť nadol">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </a>
+    </header>
+    <!-- STATS BAR -->
+    <div class="stats-bar">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item fade-up">
+                    <div class="stat-number">10+</div>
+                    <div class="stat-label">Rokov skúseností</div>
+                </div>
+                <div class="stat-item fade-up">
+                    <div class="stat-number">5000+</div>
+                    <div class="stat-label">Spokojných zákazníkov</div>
+                </div>
+                <div class="stat-item fade-up">
+                    <div class="stat-number">20+</div>
+                    <div class="stat-label">Štýlov strihov</div>
+                </div>
+                <div class="stat-item fade-up">
+                    <div class="stat-number">4.9</div>
+                    <div class="stat-label">Hodnotenie ★</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- ABOUT -->
+    <section class="about" id="o-nas" aria-label="O nás">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image fade-up">
+                    <div class="about-image-frame">
+                        <div class="about-img-placeholder">
+                            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M50 15 C35 15 25 30 25 50 C25 70 35 85 50 85 C65 85 75 70 75 50 C75 30 65 15 50 15Z" stroke="#C27D5F" stroke-width="1" fill="none"/>
+                                <path d="M30 45 L70 45 M30 55 L70 55" stroke="#C27D5F" stroke-width="0.5"/>
+                                <rect x="45" y="25" width="10" height="50" rx="5" stroke="#C27D5F" stroke-width="0.5" fill="none"/>
+                            </svg>
+                            <span>Foto holičstva</span>
+                        </div>
+                    </div>
+                    <div class="about-image-border"></div>
+                    <div class="about-experience">
+                        <div class="about-experience-number">10+</div>
+                        <div class="about-experience-text">Rokov skúseností</div>
+                    </div>
+                </div>
+                <div class="about-text fade-up">
+                    <span class="section-label">O nás</span>
+                    <h2 class="section-title">Viac než len <span>holičstvo</span></h2>
+                    <div class="accent-line"></div>
+                    <p>
+                        Vitajte v <strong>Andyho Holičstve</strong> – vašom profesionálnom <strong>barbershope v Čadci</strong>.
+                        Sme miesto, kde sa tradičné remeslo <strong>pánského holiča</strong> stretáva s moderným štýlom.
+                        Každý zákazník, či už hľadá <strong>klasické strihanie</strong>, <strong>holenie britvou</strong>,
+                        alebo moderný <strong>fade strih</strong>, u nás nájde presne to, čo potrebuje.
+                    </p>
+                    <p>
+                        Už ste frustrovaný z hľadania holičstva, kde by ste konečne dostali strih, po akom túžite? Vďaka správnej konzultácii docielim účes, ktorý Vám vykúzli úsmev.
+                        Váš vzhľad a zdravie je pre mňa prioritou. Preto používam výhradne profesionálnu kozmetiku, ktorá je šetrná k Vašim vlasom a pokožke.
+                        Klienti pre mňa nie sú len čísla v systéme. Budujem si s nimi vzťahy založené na dôvere, pretože tá je kľúčom k dokonalým výsledkom.
+                        Mojimi rukami prešli už stovky spokojných klientov, pretože u mňa nedostanete strih podľa obrázka, ale podľa toho, kým naozaj ste!
+                    </p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <div class="about-feature-icon">
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                            </div>
+                            <span>Profesionálny prístup</span>
+                        </div>
+                        <div class="about-feature">
+                            <div class="about-feature-icon">
+                                <svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                            </div>
+                            <span>Prémiové nástroje</span>
+                        </div>
+                        <div class="about-feature">
+                            <div class="about-feature-icon">
+                                <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                            </div>
+                            <span>Vášeň pre remeslo</span>
+                        </div>
+                        <div class="about-feature">
+                            <div class="about-feature-icon">
+                                <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                            </div>
+                            <span>Hygiena na prvom mieste</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- SERVICES -->
+    <section class="services" id="sluzby" aria-label="Naše služby">
+        <div class="container">
+            <div class="services-header fade-up">
+                <span class="section-label">Naše služby</span>
+                <h2 class="section-title">Čo <span>ponúkame</span></h2>
+                <div class="accent-line center"></div>
+                <p style="color: var(--silver); max-width: 600px; margin: 0 auto; font-weight: 300;">
+                    Kompletné služby pánského holiča a kaderníka v Čadci. Od klasického strihania po luxusné holenie britvou.
+                </p>
+            </div>
+            <div class="services-grid">
+                <article class="service-card fade-up">
+                    <div class="service-number">01</div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 50 50" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M15 8 L15 42 M35 8 L35 42" stroke="#C27D5F" stroke-width="2" fill="none"/>
+                            <path d="M15 20 C15 20 25 25 35 20 M15 30 C15 30 25 35 35 30" stroke="#4A8B8B" stroke-width="1.5" fill="none"/>
+                            <circle cx="15" cy="44" r="3" fill="#C27D5F"/><circle cx="35" cy="44" r="3" fill="#C27D5F"/>
+                        </svg>
+                    </div>
+                    <h3>Strihanie vlasov</h3>
+                    <p>Profesionálne <strong>strihanie nožnicami</strong> a <strong>strihanie strojčekom</strong>. <strong>Klasické strihanie</strong> aj moderné techniky pre dokonalý <strong>pánsky účes</strong>.</p>
+                    <div class="service-tags">
+                        <span class="service-tag">Nožnice</span>
+                        <span class="service-tag">Strojček</span>
+                        <span class="service-tag">Klasický strih</span>
+                    </div>
+                </article>
+                <article class="service-card fade-up">
+                    <div class="service-number">02</div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 50 50" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M15 8 L22 45" stroke="#C27D5F" stroke-width="2" fill="none"/>
+                            <path d="M15 8 C15 5 22 5 22 8" stroke="#C27D5F" stroke-width="1.5" fill="none"/>
+                            <line x1="32" y1="10" x2="37" y2="42" stroke="#4A8B8B" stroke-width="2"/>
+                            <ellipse cx="37" cy="43" rx="3" ry="2" fill="#4A8B8B"/>
+                        </svg>
+                    </div>
+                    <h3>Klasické holenie</h3>
+                    <p>Luxusné <strong>holenie britvou</strong>, <strong>holenie shavettou</strong> a <strong>holenie shaverom</strong>. Zážitok zahŕňa <strong>horúci uterák</strong> a <strong>horúci zábal</strong>.</p>
+                    <div class="service-tags">
+                        <span class="service-tag">Britva</span>
+                        <span class="service-tag">Shavetta</span>
+                        <span class="service-tag">Horúci zábal</span>
+                    </div>
+                </article>
+                <article class="service-card fade-up">
+                    <div class="service-number">03</div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 50 50" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10 40 L10 25 C10 15 20 8 25 8 C30 8 40 15 40 25 L40 40" stroke="#C27D5F" stroke-width="2" fill="none"/>
+                            <path d="M15 40 L15 32 M20 40 L20 28 M25 40 L25 27 M30 40 L30 28 M35 40 L35 32" stroke="#4A8B8B" stroke-width="1.5" opacity="0.6"/>
+                        </svg>
+                    </div>
+                    <h3>Fade strihy</h3>
+                    <p>Špecializujeme sa na <strong>low fade</strong>, <strong>mid fade</strong>, <strong>hi fade</strong>, <strong>drop fade</strong>, <strong>burst fade</strong> a <strong>taper fade</strong>.</p>
+                    <div class="service-tags">
+                        <span class="service-tag">Low fade</span>
+                        <span class="service-tag">Mid fade</span>
+                        <span class="service-tag">Hi fade</span>
+                        <span class="service-tag">Drop fade</span>
+                    </div>
+                </article>
+                <article class="service-card fade-up">
+                    <div class="service-number">04</div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 50 50" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M15 40 L15 15 L35 15 L35 40" stroke="#C27D5F" stroke-width="2" fill="none"/>
+                            <path d="M12 40 L38 40" stroke="#C27D5F" stroke-width="1.5"/>
+                            <path d="M20 15 L20 8 M25 15 L25 5 M30 15 L30 8" stroke="#4A8B8B" stroke-width="1.5" fill="none"/>
+                        </svg>
+                    </div>
+                    <h3>Taper strihy</h3>
+                    <p>Elegantné <strong>taper fade</strong>, <strong>low taper</strong>, <strong>mid taper</strong> a <strong>hi taper</strong> variácie pre sofistikovaný pánsky účes.</p>
+                    <div class="service-tags">
+                        <span class="service-tag">Low taper</span>
+                        <span class="service-tag">Mid taper</span>
+                        <span class="service-tag">Hi taper</span>
+                    </div>
+                </article>
+                <article class="service-card fade-up">
+                    <div class="service-number">05</div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 50 50" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="25" cy="20" r="12" stroke="#C27D5F" stroke-width="2" fill="none"/>
+                            <path d="M17 35 C17 28 33 28 33 35" stroke="#4A8B8B" stroke-width="2" fill="none"/>
+                            <circle cx="21" cy="18" r="1.5" fill="#C27D5F"/>
+                            <circle cx="29" cy="18" r="1.5" fill="#C27D5F"/>
+                            <path d="M22 23 C22 25 28 25 28 23" stroke="#C27D5F" stroke-width="1" fill="none"/>
+                        </svg>
+                    </div>
+                    <h3>Detský holič</h3>
+                    <p><strong>Detský holič v Čadci</strong> – profesionálne a trpezlivé strihanie pre najmenších. Vytvoríme štýlové <strong>detské účesy</strong> v príjemnej atmosfére.</p>
+                    <div class="service-tags">
+                        <span class="service-tag">Detský účes</span>
+                        <span class="service-tag">Detské účesy</span>
+                    </div>
+                </article>
+                <article class="service-card fade-up">
+                    <div class="service-number">06</div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 50 50" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M25 5 L25 45" stroke="#C27D5F" stroke-width="2"/>
+                            <path d="M15 12 L25 22 L35 12" stroke="#4A8B8B" stroke-width="1.5" fill="none"/>
+                            <path d="M18 27 L25 34 L32 27" stroke="#4A8B8B" stroke-width="1.5" fill="none"/>
+                            <circle cx="25" cy="45" r="3" fill="#C27D5F"/>
+                        </svg>
+                    </div>
+                    <h3>Styling & Starostlivosť</h3>
+                    <p>Kompletný <strong>vlasový styling</strong>, <strong>masáž hlavy</strong>, <strong>úprava vlasov</strong> a <strong>vlasová starostlivosť</strong>. Profesionálne <strong>vlasové poradenstvo</strong>.</p>
+                    <div class="service-tags">
+                        <span class="service-tag">Masáž hlavy</span>
+                        <span class="service-tag">Styling</span>
+                        <span class="service-tag">Poradenstvo</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+    <!-- STYLES / GALLERY with WORKING FILTER -->
+    <section class="styles" id="ucesy" aria-label="Štýly účesov">
+        <div class="container">
+            <div class="styles-header fade-up">
+                <span class="section-label">Galéria účesov</span>
+                <h2 class="section-title">Pánske & detské <span>účesy</span></h2>
+                <div class="accent-line center"></div>
+                <p style="color: var(--silver); max-width: 600px; margin: 0 auto; font-weight: 300;">
+                    Od klasických retro účesov po moderné fade strihy. Vyberte si štýl, ktorý vám sedí.
+                </p>
+            </div>
+            <div class="styles-categories fade-up" id="filterButtons">
+                <button class="style-cat-btn active" data-filter="all">Všetky</button>
+                <button class="style-cat-btn" data-filter="fade">Fade</button>
+                <button class="style-cat-btn" data-filter="taper">Taper</button>
+                <button class="style-cat-btn" data-filter="klasika">Klasika</button>
+                <button class="style-cat-btn" data-filter="retro">Retro</button>
+                <button class="style-cat-btn" data-filter="moderne">Moderné</button>
+            </div>
+            <div class="styles-grid" id="stylesGrid">
+                <article class="style-card fade-up" data-category="fade">
+                    <div class="style-card-bg"></div>
+                    <div class="style-card-overlay">
+                        <h4>Low Fade</h4>
+                        <p>Fade strih</p>
+                    </div>
+                </article>
+                <article class="style-card fade-up" data-category="fade">
+                    <div class="style-card-bg"></div>
+                    <div class="style-card-overlay">
+                        <h4>Mid Fade</h4>
+                        <p>Fade strih</p>
+                    </div>
+                </article>
+                <article class="style-card fade-up" data-category="fade">
+                    <div class="style-card-bg"></div>
+                    <div class="style-card-overlay">
+                        <h4>Hi Fade</h4>
+                        <p>Fade strih</p>
+                    </div>
+                </article>
+                <article class="style-card fade-up" data-category="fade">
+                    <div class="style-card-bg"></div>
+                    <div class="style-card-overlay">
+                        <h4>Drop Fade</h4>
+                        <p>Fade strih</p>
+                    </div>
+                </article>
+                <article class="style-card fade-up" data-category="fade">
+                    <div class="style-card-bg"></div>
+                    <div class="style-card-overlay">
+                        <h4>Burst Fade</h4>
+                        <p>Fade strih</p>
+                    </div>
+                </article>
+                <article class="style-card fade-up" data-category="taper">
+                    <div class="style-card-bg"></div>
+                    <div class="style-card-overlay">
+                        <h4>Taper Fade</h4>
+                        <p>Taper strih</p>
+                    </div>
+                </article>
+                <article class="style-card fade-up" data-category="taper">
+                    <div class="style-card-bg"></div>
+                    <div class="style-card-overlay">
+                        <h4>Low Taper</h4>
+                        <p>Taper strih</p>
+                    </div>
+                </article>
+                <article class="style-card fade-up" data-category="retro">
+                    <div class="style-card-bg"></div>
+                    <div class="style-card-overlay">
+                        <h4>Pompadour</h4>
+                        <p>Retro účes</p>
+                    </div>
+                </article>
+                <article class="style-card fade-up" data-category="klasika">
+                    <div class="style-card-bg"></div>
+                    <div class="style-card-overlay">
+                        <h4>Side Part</h4>
+                        <p>Klasický účes</p>
+                    </div>
+                </article>
+                <article class="style-card fade-up" data-category="moderne">
+                    <div class="style-card-bg"></div>
+                    <div class="style-card-overlay">
+                        <h4>Buzz Cut</h4>
+                        <p>Moderný strih</p>
+                    </div>
+                </article>
+                <article class="style-card fade-up" data-category="moderne">
+                    <div class="style-card-bg"></div>
+                    <div class="style-card-overlay">
+                        <h4>French Crop</h4>
+                        <p>Moderný strih</p>
+                    </div>
+                </article>
+                <article class="style-card fade-up" data-category="moderne">
+                    <div class="style-card-bg"></div>
+                    <div class="style-card-overlay">
+                        <h4>Quiff Cut</h4>
+                        <p>Moderný strih</p>
+                    </div>
+                </article>
+                <article class="style-card fade-up" data-category="retro">
+                    <div class="style-card-bg"></div>
+                    <div class="style-card-overlay">
+                        <h4>Flat Top</h4>
+                        <p>Retro účes</p>
+                    </div>
+                </article>
+                <article class="style-card fade-up" data-category="retro">
+                    <div class="style-card-bg"></div>
+                    <div class="style-card-overlay">
+                        <h4>Mohawk</h4>
+                        <p>Retro účes</p>
+                    </div>
+                </article>
+                <article class="style-card fade-up" data-category="klasika">
+                    <div class="style-card-bg"></div>
+                    <div class="style-card-overlay">
+                        <h4>Caesar Cut</h4>
+                        <p>Klasický účes</p>
+                    </div>
+                </article>
+                <article class="style-card fade-up" data-category="moderne">
+                    <div class="style-card-bg"></div>
+                    <div class="style-card-overlay">
+                        <h4>V-Shape</h4>
+                        <p>Moderný strih</p>
+                    </div>
+                </article>
+                <article class="style-card fade-up" data-category="klasika">
+                    <div class="style-card-bg"></div>
+                    <div class="style-card-overlay">
+                        <h4>Longhair Cut</h4>
+                        <p>Klasický strih</p>
+                    </div>
+                </article>
+                <article class="style-card fade-up" data-category="moderne">
+                    <div class="style-card-bg"></div>
+                    <div class="style-card-overlay">
+                        <h4>Crop</h4>
+                        <p>Moderný strih</p>
+                    </div>
+                </article>
+                <article class="style-card fade-up" data-category="taper">
+                    <div class="style-card-bg"></div>
+                    <div class="style-card-overlay">
+                        <h4>Mid Taper</h4>
+                        <p>Taper strih</p>
+                    </div>
+                </article>
+                <article class="style-card fade-up" data-category="taper">
+                    <div class="style-card-bg"></div>
+                    <div class="style-card-overlay">
+                        <h4>Hi Taper</h4>
+                        <p>Taper strih</p>
+                    </div>
+                </article>
+            </div>
+            <div style="margin-top: 4rem; text-align: center;" class="fade-up">
+                <div class="ornament">
+                    <div class="ornament-line"></div>
+                    <div class="ornament-diamond"></div>
+                    <div class="ornament-line"></div>
+                </div>
+                <p style="color: var(--silver); max-width: 800px; margin: 0 auto; font-weight: 300; font-size: 0.9rem; line-height: 1.8;">
+                    V <strong style="color: var(--accent-light);">Andyho Holičstve</strong> zvládame všetky štýly – od
+                    <strong style="color: var(--accent-light);">buzzcut</strong>, <strong style="color: var(--accent-light);">crop</strong>, <strong style="color: var(--accent-light);">caesar cut</strong> cez
+                    <strong style="color: var(--accent-light);">mohawk</strong>, <strong style="color: var(--accent-light);">flat top</strong> až po elegantné
+                    <strong style="color: var(--accent-light);">pompadour</strong> a <strong style="color: var(--accent-light);">side part</strong> účesy.
+                    Pre moderné prevedenia ponúkame <strong style="color: var(--accent-light);">burst fade</strong>, <strong style="color: var(--accent-light);">taper fade</strong>,
+                    <strong style="color: var(--accent-light);">V-shape</strong> a <strong style="color: var(--accent-light);">longhair cut</strong> strihy.
+                    Sme <strong style="color: var(--accent-light);">oldschool barber</strong> s láskou k <strong style="color: var(--accent-light);">retro účesom</strong>
+                    aj <strong style="color: var(--accent-light);">vintage</strong> štýlu.
+                </p>
+            </div>
+        </div>
+    </section>
+    <!-- PRICING -->
+    <section class="pricing" id="cennik" aria-label="Cenník služieb">
+        <div class="container">
+            <div class="pricing-header fade-up">
+                <span class="section-label">Cenník</span>
+                <h2 class="section-title">Naše <span>ceny</span></h2>
+                <div class="accent-line center"></div>
+            </div>
+            <div class="pricing-table">
+                <div class="pricing-category fade-up">
+                    <h3 class="pricing-category-title">✂ Strihanie vlasov</h3>
+                    <div class="pricing-item">
+                        <div class="pricing-item-info"><h4>Strih</h4><p>Dĺžka trvania: 45 min<br>Úvodná konzultácia, strihanie strojčekom, strihanie nožnicami, umývanie hlavy, vysušenie, styling, finálna konzultácia.</p></div>
+                        <div class="pricing-item-dots"></div>
+                        <div class="pricing-item-price">17.00 €</div>
+                    </div>
+                    <div class="pricing-item">
+                        <div class="pricing-item-info"><h4>Strih 1 nadstavcom</h4><p>Dĺžka trvania: 15 min<br>Úvodná konzultácia, strihanie strojčekom, umývanie hlavy, vysušenie, finálna konzultácia.</p></div>
+                        <div class="pricing-item-dots"></div>
+                        <div class="pricing-item-price">7.00 €</div>
+                    </div>
+                    <div class="pricing-item">
+                        <div class="pricing-item-info"><h4>Holenie hlavy</h4><p>Dĺžka trvania: 30 min<br>Úvodná konzultácia, strihanie strojčekom, holenie hlavy, umývanie hlavy, vysušenie, hydratácia hlavovej pokožky, finálna konzultácia.</p></div>
+                        <div class="pricing-item-dots"></div>
+                        <div class="pricing-item-price">10.00 €</div>
+                    </div>
+                    <div class="pricing-item">
+                        <div class="pricing-item-info"><h4>Fade strih</h4><p>Low fade, mid fade, hi fade, drop fade, burst fade</p></div>
+                        <div class="pricing-item-dots"></div>
+                        <div class="pricing-item-price">18 €</div>
+                    </div>
+                    <div class="pricing-item">
+                        <div class="pricing-item-info"><h4>Taper strih</h4><p>Low taper, mid taper, hi taper, taper fade</p></div>
+                        <div class="pricing-item-dots"></div>
+                        <div class="pricing-item-price">18 €</div>
+                    </div>
+                    <div class="pricing-item">
+                        <div class="pricing-item-info"><h4>Buzz cut / Crop</h4><p>Buzzcut, French crop, Caesar cut</p></div>
+                        <div class="pricing-item-dots"></div>
+                        <div class="pricing-item-price">12 €</div>
+                    </div>
+                    <div class="pricing-item">
+                        <div class="pricing-item-info"><h4>Detský účes</h4><p>Strihanie detí do 12 rokov</p></div>
+                        <div class="pricing-item-dots"></div>
+                        <div class="pricing-item-price">10 €</div>
+                    </div>
+                </div>
+                <div class="pricing-category fade-up">
+                    <h3 class="pricing-category-title">🪒 Holenie a Úprava brady</h3>
+                    <div class="pricing-item">
+                        <div class="pricing-item-info"><h4>Úprava brady</h4><p>Dĺžka trvania: 30 min<br>Úvodná konzultácia, umývanie brady, strihanie strojčekom, strihanie nožnicami, holenie britvou/shave-om, finálna konzultácia.</p></div>
+                        <div class="pricing-item-dots"></div>
+                        <div class="pricing-item-price">13.00 €</div>
+                    </div>
+                    <div class="pricing-item">
+                        <div class="pricing-item-info"><h4>Full shave</h4><p>Dĺžka trvania: 30 min<br>Úvodná konzultácia, strihanie strojčekom, holenie britvou, hydratácia pokožky, finálna konzultácia.</p></div>
+                        <div class="pricing-item-dots"></div>
+                        <div class="pricing-item-price">13.00 €</div>
+                    </div>
+                    <div class="pricing-item">
+                        <div class="pricing-item-info"><h4>Klasické holenie britvou</h4><p>Holenie britvou, horúci uterák, balzam</p></div>
+                        <div class="pricing-item-dots"></div>
+                        <div class="pricing-item-price">15 €</div>
+                    </div>
+                    <div class="pricing-item">
+                        <div class="pricing-item-info"><h4>Holenie shavettou</h4><p>Holenie shavettou, horúci zábal, starostlivosť</p></div>
+                        <div class="pricing-item-dots"></div>
+                        <div class="pricing-item-price">15 €</div>
+                    </div>
+                    <div class="pricing-item">
+                        <div class="pricing-item-info"><h4>Holenie shaverom / strojčekom</h4><p>Rýchle a precízne holenie</p></div>
+                        <div class="pricing-item-dots"></div>
+                        <div class="pricing-item-price">10 €</div>
+                    </div>
+                </div>
+                <div class="pricing-category fade-up">
+                    <h3 class="pricing-category-title">💆 Doplnkové služby</h3>
+                    <div class="pricing-item">
+                        <div class="pricing-item-info"><h4>Komplet</h4><p>Dĺžka trvania: 60 min<br>Úvodná konzultácia, umývanie hlavy a brady, vysušenie, strihanie strojčekom, strihanie nožnicami, styling vlasov, úprava brady/full shave, zaholenie kontúr a krku, hydratácia pokožky, finálna konzultácia.</p></div>
+                        <div class="pricing-item-dots"></div>
+                        <div class="pricing-item-price">27.00 €</div>
+                    </div>
+                    <div class="pricing-item">
+                        <div class="pricing-item-info"><h4>Depilácia horúcim voskom</h4><p>Dĺžka trvania: 10 min<br>Úvodná konzultácia, depilácia, finálna konzultácia.</p></div>
+                        <div class="pricing-item-dots"></div>
+                        <div class="pricing-item-price">3.00 €</div>
+                    </div>
+                    <div class="pricing-item">
+                        <div class="pricing-item-info"><h4>Strih + Holenie kombinácia</h4><p>Kompletný balík – strihanie vlasov + klasické holenie</p></div>
+                        <div class="pricing-item-dots"></div>
+                        <div class="pricing-item-price">25 €</div>
+                    </div>
+                    <div class="pricing-item">
+                        <div class="pricing-item-info"><h4>Masáž hlavy</h4><p>Relaxačná masáž hlavy</p></div>
+                        <div class="pricing-item-dots"></div>
+                        <div class="pricing-item-price">8 €</div>
+                    </div>
+                    <div class="pricing-item">
+                        <div class="pricing-item-info"><h4>Vlasový styling</h4><p>Úprava vlasov, vlasový styling a poradenstvo</p></div>
+                        <div class="pricing-item-dots"></div>
+                        <div class="pricing-item-price">5 €</div>
+                    </div>
+                    <div class="pricing-item">
+                        <div class="pricing-item-info"><h4>Horúci uterák / zábal</h4><p>Horúci uterák alebo horúci zábal na tvár</p></div>
+                        <div class="pricing-item-dots"></div>
+                        <div class="pricing-item-price">5 €</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- PROCESS -->
+    <section class="process" aria-label="Ako to u nás funguje">
+        <div class="container">
+            <div class="process-header fade-up">
+                <span class="section-label">Ako to funguje</span>
+                <h2 class="section-title">Váš <span>zážitok</span> u nás</h2>
+                <div class="accent-line center"></div>
+            </div>
+            <div class="process-steps">
+                <div class="process-step fade-up">
+                    <div class="process-step-number">01</div>
+                    <h4>Konzultácia</h4>
+                    <p>Vlasové poradenstvo a výber ideálneho pánského účesu podľa vášho typu tváre a štýlu.</p>
+                </div>
+                <div class="process-step fade-up">
+                    <div class="process-step-number">02</div>
+                    <h4>Strihanie</h4>
+                    <p>Precízne strihanie nožnicami alebo strojčekom. Fade, taper, crop alebo klasický strih.</p>
+                </div>
+                <div class="process-step fade-up">
+                    <div class="process-step-number">03</div>
+                    <h4>Holenie & Zábal</h4>
+                    <p>Klasické holenie britvou s horúcim uterákom a horúcim zábalom pre maximálny komfort.</p>
+                </div>
+                <div class="process-step fade-up">
+                    <div class="process-step-number">04</div>
+                    <h4>Styling</h4>
+                    <p>Finálna úprava vlasov, vlasový styling a odporúčanie produktov pre domácu starostlivosť.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- TESTIMONIALS -->
+    <section class="testimonials" aria-label="Recenzie zákazníkov">
+        <div class="container">
+            <div class="testimonials-header fade-up">
+                <span class="section-label">Recenzie</span>
+                <h2 class="section-title">Čo hovoria naši <span>zákazníci</span></h2>
+                <div class="accent-line center"></div>
+            </div>
+            <div class="testimonials-grid">
+                <article class="testimonial-card fade-up">
+                    <div class="testimonial-quote">"</div>
+                    <div class="testimonial-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+                    <p class="testimonial-text">Perfektný servis a ešte lepšia atmosféra. Profesionálny, milý prístup, pohoda pri rozhovore a káva ako bonus. Práca s nožničkami extrémne precízna – detail, symetria, čistota, všetko sedí. Odchádzal som spokojný a s pocitom, že som bol v dobrých rukách. Veľká vďaka!</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">RB</div>
+                        <div><div class="testimonial-author-name">Roman Blažek</div><div class="testimonial-author-info">Odborný garant na VŠ</div></div>
+                    </div>
+                </article>
+                <article class="testimonial-card fade-up">
+                    <div class="testimonial-quote">"</div>
+                    <div class="testimonial-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+                    <p class="testimonial-text">Nedávno som mal tú česť navštíviť Andyho úplne nové holičstvo v Čadci na Slovensku a nemohol by som byť s touto skúsenosťou spokojnejší! Objednal som si termín o 8:00 ráno na kompletné ošetrenie, ktoré zahŕňalo strihanie vlasov a úpravu brady. Andy skutočne prekonal moje očakávania. Nielenže odviedol vynikajúcu prácu s mojím strihom aj bradou, ale atmosféra bola fantastická. V pozadí hrala rocková hudba a útulná pec na drevo dodávala skutočne hrejivú a príjemnú atmosféru. Ako jeden z prvých klientov som nadšený, že tento nový biznis prosperuje. Vrelo odporúčam Andyho každému, kto hľadá špičkové holičské služby!</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">ISR</div>
+                        <div><div class="testimonial-author-name">Ivai Sicilia Rodriguez</div><div class="testimonial-author-info">Majiteľ vinárstva v Španielsku</div></div>
+                    </div>
+                </article>
+                <article class="testimonial-card fade-up">
+                    <div class="testimonial-quote">"</div>
+                    <div class="testimonial-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+                    <p class="testimonial-text">Synovi urobili skvelý detský účes. Bol spokojný a nebál sa. Detský holič s trpezlivým prístupom. Najlepšie holičstvo pre deti aj dospelých v Čadci!</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">TN</div>
+                        <div><div class="testimonial-author-name">Tomáš N.</div><div class="testimonial-author-info">Stály zákazník</div></div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+    <!-- CONTACT -->
+    <section class="contact" id="kontakt" aria-label="Kontakt">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 4rem;" class="fade-up">
+                <span class="section-label">Kontakt</span>
+                <h2 class="section-title">Navštívte <span>nás</span></h2>
+                <div class="accent-line center"></div>
+            </div>
+            <div class="contact-grid">
+                <div class="fade-up">
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon">
+                            <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        </div>
+                        <div>
+                            <h4>Adresa</h4>
+                            <p>Andyho Holičstvo<br>ul. SNP 2923/21<br>022 01 Čadca</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon">
+                            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </div>
+                        <div>
+                            <h4>Telefón</h4>
+                            <p><a href="tel:+421911607879" style="color: var(--light); text-decoration: none;">+421 911 607 879</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon">
+                            <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 7L2 7"/></svg>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:info@andyhoholicstvo.sk" style="color: var(--light); text-decoration: none;">info@andyhoholicstvo.sk</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-hours">
+                        <h3>Otváracie hodiny</h3>
+                        <div class="hours-row"><span>Pondelok – Piatok</span><span>09:00 – 18:00</span></div>
+                        <div class="hours-row"><span>Sobota</span><span>09:00 – 14:00</span></div>
+                        <div class="hours-row"><span>Nedeľa</span><span>Zatvorené</span></div>
+                    </div>
+                </div>
+                <div class="contact-map fade-up" id="rezervacia">
+                    <div class="map-placeholder">
+                        <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        <p>Andyho Holičstvo</p>
+                        <p style="color: var(--accent); margin-top: 0.5rem;">Čadca, Slovensko</p>
+                        <a href="tel:+421911607879" class="btn-primary" style="margin-top: 1.5rem; display: inline-flex;">
+                            <span>Zavolajte nám</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- FOOTER -->
+    <footer role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="#domov" class="nav-logo" style="margin-bottom: 1rem; display: inline-flex;">
+                        <div class="nav-logo-text">
+                            <span class="nav-logo-name" style="font-size: 2rem;">ANDYHO</span>
+                            <span class="nav-logo-sub">Holičstvo • Barbershop Čadca</span>
+                        </div>
+                    </a>
+                    <p class="footer-brand-text">
+                        Andyho Holičstvo je profesionálny barbershop v Čadci.
+                        Ponúkame klasické strihanie, holenie britvou, fade strihy,
+                        retro účesy a kompletnú vlasovú starostlivosť pre pánov aj deti.
+                        Sme váš najlepší barber, holič a kaderník v Čadci.
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h4>Služby</h4>
+                    <ul>
+                        <li><a href="#sluzby">Strihanie vlasov</a></li>
+                        <li><a href="#sluzby">Klasické holenie</a></li>
+                        <li><a href="#sluzby">Fade strihy</a></li>
+                        <li><a href="#sluzby">Taper strihy</a></li>
+                        <li><a href="#sluzby">Detský holič</a></li>
+                        <li><a href="#sluzby">Masáž hlavy</a></li>
+                        <li><a href="#sluzby">Vlasový styling</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Účesy</h4>
+                    <ul>
+                        <li><a href="#ucesy">Low fade</a></li>
+                        <li><a href="#ucesy">Mid fade</a></li>
+                        <li><a href="#ucesy">Pompadour</a></li>
+                        <li><a href="#ucesy">Side part</a></li>
+                        <li><a href="#ucesy">Buzz cut</a></li>
+                        <li><a href="#ucesy">French crop</a></li>
+                        <li><a href="#ucesy">Retro účesy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigácia</h4>
+                    <ul>
+                        <li><a href="#domov">Domov</a></li>
+                        <li><a href="#o-nas">O nás</a></li>
+                        <li><a href="#sluzby">Služby</a></li>
+                        <li><a href="#ucesy">Účesy</a></li>
+                        <li><a href="#cennik">Cenník</a></li>
+                        <li><a href="#kontakt">Kontakt</a></li>
+                        <li><a href="https://booqme.sk/sk/rezervacia/andyho-holicstvo">Rezervácia</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 Andyho Holičstvo – Barbershop Čadca. Všetky práva vyhradené. | Holič Čadca | Kaderník Čadca | Barber Čadca</p>
+                <div class="footer-social">
+                    <a href="https://www.facebook.com/p/Andyho-holi%C4%8Dstvo-61583822792371/" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                    </a>
+                    <a href="https://www.instagram.com/andyho_holicstvo/" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+                    </a>
+                    <a href="#" aria-label="TikTok">
+                        <svg viewBox="0 0 24 24"><path d="M12 2v14a4 4 0 1 1-3-3.87V8.5A8 8 0 1 0 20 16V8a5 5 0 0 0 3 1V5a5 5 0 0 1-5-3h-4"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- SEO KEYWORDS -->
+    <div class="seo-keywords" aria-hidden="true">
+        <h2>Andyho Holičstvo – Barber, Barbier a Barbershop v Čadci</h2>
+        <p>Andyho holičstvo, Andyho Holičstvo, Andyho Holicstvo, andyho holicstvo. Barber Čadca, barber Cadca, Barbier Čadca, barbier Cadca. Barbershop Čadca, barbershop Cadca. Holič Čadca, holic Cadca. Kaderník Čadca, kadernik Cadca. Holičstvo Čadca, holicstvo Cadca. Holenie britvou, holenie shavettou, holenie strojčekom, holenie strojcekom, holenie shaverom. Horúci uterák, horuci uterak, horúci zábal, horuci zabal. Klasické holenie, klasicke holenie. Klasické strihanie, klasicke strihanie. Klasický účes, klasicky uces. Najlepší barber, najlepsi barber, najlepší barbier, najlepsi barbier. Najlepší barbershop, najlepsi barbershop. Najlepšie holičstvo, najlepsie holicstvo. Masáž hlavy, masaz hlavy. Oldschool barber, oldschool barbier. Pánsky holič, pansky holic. Pánske kaderníctvo, panske kadernictvo. Pánsky kaderník, pansky kadernik. Pánsky účes, pansky uces. Pánske účesy, panske ucesy. Detský holič, detsky holic. Detský účes, detsky uces. Detské účesy, detske ucesy. Retro barber, retro barbier. Retro účes, retro uces. Retro účesy, retro ucesy. Strih Čadca, strih Cadca. Strihanie Čadca, strihanie Cadca. Strihanie nožnicami, strihanie noznicami. Strihanie strojčekom, strihanie strojcekom. Vintage barber, vintage barbier. Vlasový styling, vlasovy styling. Vlasový stylista, vlasovy stylista. Strih vlasov, strihanie vlasov. Úprava vlasov, uprava vlasov. Vlasová starostlivosť, vlasova starostlivost. Vlasové poradenstvo, vlasove poradenstvo. Buzzcut, buzz cut, buzz-cut. Hifade, hi fade, hi-fade. Midfade, mid fade, mid-fade. Lowfade, low fade, low-fade. Vshape, V shape, V-shape. Dropfade, drop fade, drop-fade. Taper fade, taperfade, taper-fade. Lowtaper, low taper, low-taper. Hitaper, hi taper, hi-taper. Midtaper, mid taper, mid-taper. Quiff cut, quiff-cut. Longhair cut, longhair-cut. Caesar cut, caesar-cut. Burst fade, burstfade, burst-fade. Mohawk. Flat top, flat-top. Pompadour. Side part, sidepart, side-part. Crop. French crop, frenchcrop, french-crop.</p>
+    </div>
+    <script>
+        // ===== MOBILE MENU =====
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+        hamburger.addEventListener('click', function() {
+            navLinks.classList.toggle('active');
+            const isOpen = navLinks.classList.contains('active');
+            hamburger.setAttribute('aria-expanded', isOpen);
+        });
+        document.querySelectorAll('.nav-links a').forEach(function(link) {
+            link.addEventListener('click', function() {
+                navLinks.classList.remove('active');
+                hamburger.setAttribute('aria-expanded', 'false');
+            });
+        });
+        // ===== WORKING FILTER SYSTEM =====
+        const filterButtons = document.querySelectorAll('.style-cat-btn');
+        const styleCards = document.querySelectorAll('.style-card');
+        filterButtons.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+                // Update active button
+                filterButtons.forEach(function(b) { b.classList.remove('active'); });
+                btn.classList.add('active');
+                const filter = btn.getAttribute('data-filter');
+                styleCards.forEach(function(card) {
+                    const category = card.getAttribute('data-category');
+                    if (filter === 'all' || category === filter) {
+                        card.classList.remove('hidden');
+                        card.style.display = '';
+                    } else {
+                        card.classList.add('hidden');
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+        // ===== INTERSECTION OBSERVER FOR ANIMATIONS =====
+        var observer = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        });
+        document.querySelectorAll('.fade-up').forEach(function(el) {
+            observer.observe(el);
+        });
+        // ===== NAVBAR BACKGROUND ON SCROLL =====
+        window.addEventListener('scroll', function() {
+            var nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.style.boxShadow = '0 4px 30px rgba(0,0,0,0.3)';
+            } else {
+                nav.style.boxShadow = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
